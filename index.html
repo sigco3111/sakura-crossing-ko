@@ -111,7 +111,7 @@
       linear-gradient(135deg, rgba(66,74,112,.48), rgba(222,140,151,.22) 48%, rgba(246,229,219,.38)),
       rgba(235,235,244,.26);
     backdrop-filter: blur(8px) saturate(.82);
-    transition: opacity .45s ease, visibility .45s ease;
+    transition: opacity .45s ease;
     isolation: isolate;
   }
   .overlay::before,
@@ -139,7 +139,7 @@
       0 0 0 34px rgba(255,244,235,.08),
       0 0 0 70px rgba(209,109,120,.06);
   }
-  .overlay.hidden { opacity: 0; visibility: hidden; }
+  .overlay.hidden { opacity: 0; visibility: hidden; transition: opacity .45s ease, visibility 0s .45s; }
 
   .menu-panel {
     --ink: #3a334e;
@@ -500,7 +500,7 @@
     .overlay, .menu-action { transition: none; }
   }
 </style>
-  <script type="module" crossorigin src="./assets/index-BWsq16Cy.js"></script>
+  <script type="module" crossorigin src="./assets/index-ChXvpjQn.js"></script>
 </head>
 <body>
   <canvas id="view"></canvas>
