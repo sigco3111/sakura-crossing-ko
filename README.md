@@ -4,9 +4,11 @@
 
 Kenton Wang의 [Sakura Crossing](https://github.com/Kenton-GMI/sakura-crossing)을 바탕으로 만든 한국어판입니다. [원본 영어 README](README.en.md)의 조작과 음원 설명은 원작 기준입니다.
 
+[브라우저에서 산책 시작](https://sigco3111.github.io/sakura-crossing-ko/)
+
 ## 실행 화면
 
-크롬의 390×844 모바일 화면으로 한국어판을 직접 실행해 캡처했습니다.
+크롬의 390×844 모바일 화면으로 한국어판을 직접 실행해 캡처했습니다. [일시정지와 음량 설정 화면](docs/ko/mobile-pause.png)도 확인할 수 있습니다.
 
 | 한국어 메뉴 | 건널목 탐색과 터치 조작 |
 | --- | --- |

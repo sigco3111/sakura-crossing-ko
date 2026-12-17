@@ -153,7 +153,11 @@ export function createHud({ volume = 0.34, hasMusic = true } = {}) {
         hintVisible = true;
         hint.classList.remove('faded');
       } else {
-        requestAnimationFrame(() => actionButton.focus({ preventScroll: true }));
+        const focusContinue = () => {
+          if (!overlay.classList.contains('hidden')) actionButton.focus({ preventScroll: true });
+        };
+        focusContinue();
+        requestAnimationFrame(focusContinue);
       }
     },
     setVolume(value) {
